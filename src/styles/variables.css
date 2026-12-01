@@ -8,7 +8,7 @@
   /* ---------- cores ---------- */
   --bg: #070d1b;
   --bg-gradient: linear-gradient(180deg, #0b1630 0%, #070d1b 45%, #050914 100%);
-  --bg-nav: rgba(14, 24, 46, 0.75);
+  --bg-nav: rgba(14, 24, 46, 0.964);
 
   --nav-metal: linear-gradient(180deg, rgba(90, 120, 190, 0.26) 0%, rgba(24, 38, 76, 0.4) 100%);
   --nav-highlight: rgba(255, 255, 255, 0.22);
@@ -31,7 +31,7 @@
 [data-theme="light"] {
   --bg: #eef3fa;
   --bg-gradient: linear-gradient(180deg, #f5f8fd 0%, #e8eff8 55%, #dae6f4 100%);
-  --bg-nav: rgba(244, 248, 253, 0.75);
+  --bg-nav: rgba(244, 248, 253, 0.979);
 
  --nav-metal: linear-gradient(180deg, rgba(255, 255, 255, 0.62) 0%, rgba(214, 228, 244, 0.5) 100%);
   --nav-highlight: rgba(255, 255, 255, 0.95);

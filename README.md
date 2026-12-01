@@ -6,12 +6,12 @@
 </p>
 
 <p align="center">
-  <a href="https://sem-por-enquanto.vercel.app"><strong>Ver o site ao vivo ↗</strong></a>
+  <a href="https://portfolio-samuel-dev5.vercel.app/"><strong>Ver o site ao vivo ↗</strong></a>
 </p>
 
 <p align="center">
-  <img src="public/preview-escuro.png" alt="Portfolio no tema escuro" width="49%" />
-  <img src="public/preview-claro.png" alt="Portfolio no tema claro" width="49%" />
+  <img src="src/docs/preview-escuro.png" alt="Portfolio no tema escuro" width="49%" />
+  <img src="src/docs/preview-claro.png" alt="Portfolio no tema claro" width="49%" />
 </p>
 
 <p align="center">
@@ -93,4 +93,4 @@ Estou buscando um estágio em desenvolvimento de software. Se o projeto te inter
 
 ---
 
-<p align="center">Feito por Samuel.</p>
+<p align="center">Feito por Samuel Silva.</p>

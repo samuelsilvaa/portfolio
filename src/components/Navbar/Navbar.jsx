@@ -44,7 +44,11 @@ function Navbar() {
                         ))}
 
                         <li className='navbar-links-cv'>
-                            <a href="/curriculo-samuel.pdf" onClick={closeMenu}>Currículo</a>
+                            <a href="/curriculo-samuel-silva.pdf" 
+                            onClick={closeMenu}
+                            target='_blank'
+                            rel="noopener noreferrer"
+                            >Currículo</a>
                         </li>
                     </ul>
 
@@ -58,7 +62,10 @@ function Navbar() {
                             {isDark ? <Moon size={18} /> : <Sun size={18} />}
 
                         </button>
-                        <a href="/curriculo-samuel.pdf" className='navbar-cv' /*download*/>
+                        <a href="/curriculo-samuel-silva.pdf"
+                        className='navbar-cv'
+                        target='_blank'
+                         rel="noopener noreferrer" /*download*/>
                             Currículo
                         </a>
 
